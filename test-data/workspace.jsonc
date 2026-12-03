@@ -50,6 +50,6 @@
     "enableWorkspaceConfigWrite": true
   },
   "teambit.harmony/bit": {
-    "engine": "1.12.2"
+    "engine": "2.2.164"
   }
 }
